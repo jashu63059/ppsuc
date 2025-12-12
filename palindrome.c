@@ -1,8 +1,8 @@
 #include<stdio.h>
-int main ()
+int main()
 {
-	int n,rem,rev=0,temp;
-	printf ("enter n value");
+	int n,rev=0,rem,temp;
+	printf("enter n value");
 	scanf("%d",&n);
 	temp=n;
 	while(n!=0)
@@ -11,11 +11,11 @@ int main ()
 		rev=rev*10+rem;
 		n=n/10;
 	}
-	if(rev==temp)
+	     if(rev==temp)
 	{
-		printf("%d is palinedrome",temp);
+		       printf("%d is palindrome",temp);
 	}
-	else
+	         else
 	{
 		printf("%d is not palindrome",temp);
 	}

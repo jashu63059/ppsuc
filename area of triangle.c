@@ -1,12 +1,10 @@
-#include <stdio.h> 
- int main()
+//area of triangle
+#include<stdio.h>
+int main()
 {
-int b,h;
-float Area;
-printf("Enter Values of b and h: ");
-scanf("%d%d",&b,&h);
-Area=0.5*b*h;
-printf("Area of Triangle is :%f",Area);
-return 0;
+ float base,height,area;
+ printf("enter base and height values");
+ scanf("%f%f",&base,&height);
+ area=0.5*base*height;
+ printf("%.2f",area);
 }
-
